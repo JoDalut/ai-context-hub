@@ -36,6 +36,10 @@ Read AGENTS.md and the exact project file (fresh from main or a requested commit
 
 There is no protocol file-size or word-count target. Keep the canonical snapshot comprehensive. Where a platform's technical limits require splitting, use clearly named Markdown appendices with a manifest of paths and revisions; include all required references in the canonical file and review the entire publication atomically. A reader must follow the manifest rather than assume the overview is complete. Retain stable IDs and detailed decision history; avoid meaningless duplicates. The dashboard preview may have a transport size limit; it does not limit the actual Markdown document. Mark inactive projects as `paused` or `archived`, not silently deleted. Removing a public file does not erase clones, caches or Git history. If sensitive data is exposed, notify the owner, stop further sharing, revoke any exposed credentials, and follow repository remediation procedures; do not promise complete erasure.
 
+## Optional modular context
+
+Follow [COMPILER.md](COMPILER.md) for lossless, revision-bound modules derived from the canonical file. Modules are optional and must not replace or shorten the canonical snapshot. Preserve the full context and review any publication of derived files. A reader may use a verified subset for a focused task, but must not claim to have loaded the entire project unless all necessary context was retrieved.
+
 ## Trust and synchronization
 
 - Human-approved canonical project context is the shared state. The latest approved commit is the source of truth for the hub, not necessarily for the underlying project.

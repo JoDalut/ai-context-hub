@@ -7,6 +7,7 @@ A provider-independent, public Markdown interchange for transferring comprehensi
 - [AGENTS.md](AGENTS.md): instructions for every participating AI.
 - [PROTOCOL.md](PROTOCOL.md): export, import, update and conflict rules.
 - [PROJECTS.md](PROJECTS.md): directory of published projects.
+- [COMPILER.md](COMPILER.md): optional lossless modular representation and manifest.
 - [Project template](templates/PROJECT.md): canonical project context format.
 - [Handoff template](templates/HANDOFF.md): portable document to return to the user.
 - [Fictional example](examples/demo-project.md): an illustrative handoff, not a real project.
