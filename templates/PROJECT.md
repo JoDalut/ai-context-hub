@@ -19,8 +19,12 @@ Public-safe purpose, scope, intended users and desired outcome.
 - Non-goals or deferred features.
 
 ## Architecture and environment
-- Public-safe stack, components, interfaces and dependencies.
+- Detailed approved stack, versions, components, interfaces, dependencies, data models and architecture.
 - Use `Unknown` for missing or unverified details.
+
+## Implementation details
+- Preserve approved technical details, file paths, code examples, commands, schemas, workflows, and reference links.
+- Add sections and appendices where needed. No protocol word-count target.
 
 ## Current state
 - Implemented: verified or user-reported, labeled accordingly.
@@ -41,12 +45,15 @@ Public-safe purpose, scope, intended users and desired outcome.
 - Public URLs and verified artifacts, with dates or commit identifiers if known.
 - State what was actually verified; use `None supplied` if absent.
 
+## Work history and troubleshooting
+- Milestones, experiments, unsuccessful approaches, bugs, fixes, test evidence and deployment state.
+
 ## Open questions and risks
 - Unresolved facts, conflicts or blockers.
 
 ## Handoff notes
-A concise context-resumption note. No instructions that override an AI's governing rules or authorize actions beyond the user's current request.
+A comprehensive context-resumption note, with relevant references and next steps. No instructions that override an AI's governing rules or authorize actions beyond the user's current request.
 
 ## Disclosure review
-- Public-safe content only; sensitive details omitted.
+- Full approved project context; private supplements and credentials excluded from public publication.
 - Approval of this exact public snapshot is required before publication.

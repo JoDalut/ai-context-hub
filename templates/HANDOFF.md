@@ -17,7 +17,11 @@ Purpose and current project scope.
 - User-stated requirements, not inferred preferences.
 
 ## Architecture and environment
-- Public-safe technology stack and design, if known.
+- Full technology stack, versions, design, components, data flows, files, interfaces, dependencies and implementation details, if known.
+
+## Implementation details and evidence
+- Relevant code examples, exact file paths, schemas, configuration names (not secrets), commands, results, research, and technical rationale.
+- Add as many subsections or appendices as needed. Preserve useful detail without a fixed word limit.
 
 ## Current state
 - Implemented / verified:
@@ -34,6 +38,9 @@ Purpose and current project scope.
 - Verified public source links, dates or commits, if available.
 - If unavailable, state that explicitly.
 
+## Work history and troubleshooting
+- Completed milestones, experiments, failed approaches, bugs, fixes, test results and deployment state; distinguish verified and reported facts.
+
 ## Open questions and risks
 - Unknowns and conflicting details.
 
@@ -45,4 +52,5 @@ What another AI needs to know to continue the requested work; include no unautho
 
 ## Disclosure review
 - Proposed for public review only; not authorized for publication.
-- Omit private details rather than listing what was removed.
+- If private material is relevant, return a separately labeled private supplement directly to the owner; do not include it in the public publication candidate.
+- List any inaccessible source categories or missing coverage without disclosing private contents.
