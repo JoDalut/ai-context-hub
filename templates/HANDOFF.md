@@ -6,6 +6,7 @@ title: "Example project"
 base_revision: unknown
 mode: snapshot
 visibility: public-draft
+source_ai: unknown
 ---
 
 # Project handoff: Example project

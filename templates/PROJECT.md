@@ -7,6 +7,7 @@ status: planned
 revision: 1
 updated_at: "YYYY-MM-DDTHH:MM:SSZ"
 visibility: public
+source_ai: unknown
 ---
 
 # Example project
